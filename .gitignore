@@ -1,0 +1,16 @@
+# compiled binaries
+*.o
+*.out
+stage0/01_hello
+stage0/02_variables
+stage0/03_pointers
+stage0/04_strings
+stage0/05_structs
+stage0/06_malloc
+stage0/07_linked_list
+alsh
+
+# editor noise
+.vscode/
+.idea/
+.DS_Store
